@@ -1,0 +1,19 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "Resources.h"
+
+IDD_SIGNIN DIALOGEX 0, 0, 258, 159
+STYLE DS_SETFONT | DS_CENTER | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "登录城市公交"
+FONT 10, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "账号", -1, 16, 20, 40, 15
+    EDITTEXT IDC_ACCOUNT, 53, 15, 188, 22, ES_AUTOHSCROLL | WS_TABSTOP
+    LTEXT "密码", -1, 16, 52, 40, 15
+    EDITTEXT IDC_PASSWORD, 53, 47, 188, 22, ES_PASSWORD | ES_AUTOHSCROLL | WS_TABSTOP
+    LTEXT "演示乘客     passenger", -1, 16, 80, 224, 14
+    LTEXT "演示管理     admin    密码设置见 README", -1, 16, 96, 224, 14
+    LTEXT "", IDC_LOGIN_ERROR, 16, 125, 107, 23
+    DEFPUSHBUTTON "登录", IDOK, 127, 121, 54, 23
+    PUSHBUTTON "取消", IDCANCEL, 187, 121, 54, 23
+END

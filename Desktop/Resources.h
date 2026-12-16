@@ -1,0 +1,8 @@
+#pragma once
+
+#define IDD_SIGNIN 102
+#define IDC_DESCRIPTION 1101
+#define IDC_VALUE 1102
+#define IDC_ACCOUNT 1103
+#define IDC_PASSWORD 1104
+#define IDC_LOGIN_ERROR 1105
