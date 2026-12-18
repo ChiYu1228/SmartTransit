@@ -1,0 +1,16 @@
+/.idea/
+/.qt/
+/.vs/
+/cmake-build-*/
+/build*/
+/out/
+/CMakeUserPresets.json
+*.exe
+*.dll
+*.obj
+*.o
+*.user
+# 工作文件和用户导出的备份可能包含账号，只提交公开的教学数据。
+*.txt
+!CMakeLists.txt
+!examples/zhengzhou.txt

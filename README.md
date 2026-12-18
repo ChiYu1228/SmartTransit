@@ -1,5 +1,11 @@
 # SmartTransit · 智能公交管理系统
 
+## Qt 版
+
+用 CLion 直接打开 [BusSystem](BusSystem/) 目录。新版使用 Qt Widgets 和 QGraphicsView，支持五种出行策略、单线路行驶模拟、停运影响预览和分时客流统计。[编译说明与示例操作](BusSystem/README.md) 中附有可离线使用的郑州模拟线网。
+
+## MFC 版
+
 C++17 单进程项目。MFC 窗口与控制台共用一套 C++ 头文件接口。站点、线路、运营和乘车查询在内存中计算，默认自动保存到文件，可以离线演示。
 
 ## 郑州线网演示
